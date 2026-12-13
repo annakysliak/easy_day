@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "906250601679",
+    "project_id": "easyday-e1ce0",
+    "storage_bucket": "easyday-e1ce0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:906250601679:android:547e6929fa1446f70923ba",
+        "android_client_info": {
+          "package_name": "com.example.easy_day"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4eTqfYI0_PaXAIf8G7Ki1eEhXTV4VHAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
